@@ -14,7 +14,7 @@ const Header = () => {
 
 
     return (
-        <header className="border-b-2 border-gray-800 bg-slate-950 flex py-6 px-4  lg:px-14 xl:px-44 2xl:px-60  sticky top-0 z-40 ">
+        <header className="border-b-2 border-gray-800 bg-slate-950 flex py-6 px-4  lg:px-14 xl:px-44 2xl:px-60  sticky top-0 z-40">
             <div className="flex flex-1 justify-between">
                 <div className="flex items-center gap-4">
                     <div className="relative flex items-center justify-center">

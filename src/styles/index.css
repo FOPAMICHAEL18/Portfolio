@@ -13,3 +13,9 @@
         @apply flex flex-col flex-1 p-2 lg:px-10 xl:px-40 2xl:px-56 ;
     }
 }
+
+@layer base {
+  html, body {
+    @apply max-w-full overflow-x-hidden;
+  }
+}

@@ -71,12 +71,12 @@ const Contact = () => {
     return (
         <div className="page items-center p-2">
             <div className="pt-12 pb-12">
-                <h1 className="text-5xl font-extrabold text-transparent bg-clip-text bg-linear-to-r from-emerald-400 to-teal-500 tracking-tight mb-3 p-2 text-center min-w-72">Let's Build Something Together</h1>
+                <h1 className="text-3xl sm:text-5xl font-extrabold text-transparent bg-clip-text bg-linear-to-r from-emerald-400 to-teal-500 tracking-tight mb-3 p-2 text-center min-w-72">Let's Build Something Together</h1>
                 <p className   ="text-white  text-sm sm:text-xl leading-relaxed text-center max-w-2xl px-10">
                     Have a project in mind or an opportunity to collaborate? Don't hesitate to contact me!
                 </p>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start min-w-72 sm:min-w-xl lg:min-w-3xl pb-12">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start min-w-32 sm:min-w-xl lg:min-w-3xl pb-12">
                     <Link to="mailto:fopamichael18@gmail.com" className="flex items-center gap-4 p-4 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-emerald-500 transition duration-200 group">
                         <div className="p-3 bg-emerald-500/20 text-emerald-500 group-hover:scale-105 rounded-lg transition-transform duration-200">
                             <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
@@ -130,7 +130,7 @@ const Contact = () => {
                         </div>
                     </Link>
             </div>
-            <form action="" className="flex flex-col gap-6 border border-white/10 p-10 rounded-2xl min-w-72 lg:min-w-3xl" onSubmit={handleSubmit}>
+            <form action="" className="flex flex-col gap-6 border border-white/10 p-10 rounded-2xl min-w-32 lg:min-w-3xl" onSubmit={handleSubmit}>
                 <h1 className="text-center text-3xl font-extrabold text-transparent bg-clip-text bg-linear-to-r from-emerald-400 to-teal-500 mb-4">State your problem/How can I help you?</h1>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>

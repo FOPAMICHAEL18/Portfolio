@@ -32,18 +32,18 @@ const Projects = () => {
 
     return (
         <div className="page ">
-            <h1 className="text-5xl font-extrabold text-transparent bg-clip-text bg-linear-to-r from-emerald-400 to-teal-500 px-4  pt-12 uppercase min-w-md">My projects </h1>
-            <p className="text-xl text-white p-4">Discover all my projects</p>
+            <h1 className="text-3xl sm:text-5xl font-extrabold text-transparent bg-clip-text bg-linear-to-r from-emerald-400 to-teal-500 px-4  pt-12 uppercase min-w-32">My projects </h1>
+            <p className="text-sm sm:text-xl text-white p-4">Discover all my projects</p>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 px-4 py-8">
                     {projectsList.map((project) => (
-                        <div className=" rounded-lg p-6 border border-white/10 transition-all duration-200 ease-in-out hover:-translate-y-1 hover:shadow-lg hover:shadow-black/40 hover:cursor-pointer bg-slate-900" key={project.id}>
-                            <div className="flex justify-between items-start mb-4 gap-4">
-                                <h3 className="text-xl font-bold text-white">{project.title}</h3>
+                        <div className=" rounded-lg p-6 border border-white/10 transition-all duration-200 ease-in-out hover:-translate-y-1 hover:shadow-lg hover:shadow-black/40 hover:cursor-pointer bg-slate-900 " key={project.id}>
+                            <div className="flex justify-between items-start mb-4 gap-2 sm:gap-4">
+                                <h3 className="text-sm sm:text-xl font-bold text-white">{project.title}</h3>
                                 <span className={`px-3 py-2 rounded-full text-xs font-semibold whitespace-nowrap ${getStatusColor(project.status)}`}>
                                     {project.status}
                                 </span>
                             </div>
-                            <p className="text-[#ccc] leading-relaxed mb-4">{project.description}</p>
+                            <p className="text-[#ccc] text-sm sm:text-base leading-relaxed mb-4">{project.description}</p>
                             <div className="flex items-center gap-4 mb-4">
                                 <div className="flex-1 h-2 bg-white/10 rounded overflow-hidden">
                                     <div
