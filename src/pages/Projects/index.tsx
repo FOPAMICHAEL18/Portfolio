@@ -31,7 +31,7 @@ const Projects = () => {
     };
 
     return (
-        <div className="page p-2">
+        <div className="page ">
             <h1 className="text-5xl font-extrabold text-transparent bg-clip-text bg-linear-to-r from-emerald-400 to-teal-500 px-4  pt-12 uppercase min-w-md">My projects </h1>
             <p className="text-xl text-white p-4">Discover all my projects</p>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 px-4 py-8">
