@@ -28,9 +28,9 @@ const About = () => {
             </div>
             <div className="flex flex-col gap-3  min-w-72 mb-12">
                 <h2 className="text-3xl sm:text-5xl font-extrabold text-transparent bg-clip-text bg-linear-to-r from-emerald-400 to-teal-500 mb-4 p-4 text-center uppercase">MY SKILLS</h2>
-                <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-6">
+                <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3 sm:gap-6">
                     {skillsList.map((skill) => (
-                        <div key={skill.id} className="px-1 py-2 sm:p-6 rounded-xl shadow-md border-white/10  border-2 transition-all hover:shadow-lg  hover:cursor-pointer min-w-12" >
+                        <div key={skill.id} className="p-4 sm:p-6 rounded-xl shadow-md border-white/10  border-2 transition-all hover:shadow-lg  hover:cursor-pointer min-w-2" >
                             <h3 className="text:2xl sm:text-3xl font-extrabold text-transparent bg-clip-text bg-linear-to-r from-emerald-400 to-teal-500  mb-2">{skill.title}</h3>
                             <p className="text-gray-600 text-sm sm:text-xl">{skill.els}</p>
                         </div>
