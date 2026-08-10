@@ -14,7 +14,7 @@ const About = () => {
 
     return (
         <div className="page gap-12 items-center  justify-center p-8 ">
-            <div className="flex flex-col items-center min-w-md">
+            <div className="flex flex-col items-center min-w-72">
                 <h1 className="text-5xl font-extrabold text-transparent bg-clip-text bg-linear-to-r from-emerald-400 to-teal-500 mb-4 p-4 text-center uppercase">ABOUT ME</h1>
                 <p className="text-lg text-slate-400 leading-relaxed max-w-6xl text-center">
                     As a passionate software engineer focused on building reliable systems, I develop high-performance web applications designed to deliver 
@@ -26,7 +26,7 @@ const About = () => {
                     Driven by curiosity and technical rigor, I enjoy solving complex problems and turning concrete ideas into robust, scalable software.
                 </p>
             </div>
-            <div className="flex flex-col gap-3  min-w-md mb-12">
+            <div className="flex flex-col gap-3  min-w-72 mb-12">
                 <h2 className="text-5xl font-extrabold text-transparent bg-clip-text bg-linear-to-r from-emerald-400 to-teal-500 mb-4 p-4 text-center uppercase">MY SKILLS</h2>
                 <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-6">
                     {skillsList.map((skill) => (
