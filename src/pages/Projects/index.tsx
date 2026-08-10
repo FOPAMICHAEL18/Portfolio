@@ -13,7 +13,7 @@ const Projects = () => {
     }
     const projectsList:projects[] = [
         {id:1, title:"Plateforme client/prestataire", description:"mise en place d'une plateforme de mise en relation entre client et prestataire", status:"Termine", progress:100, tools:["React", "Springboot", "MySQL"], startYear:2026, startDate:new Date("2026-05-15"), endDate:new Date("2026-07-28")},
-        {id:2, title:"Portfolio", description:"realisation d'un portfolio personnel pour la presentation de ma personne et des mes competences", status:"Termine", progress:100, tools:["React", "tailwind"], startYear:2026, startDate:new Date("2026-08-8"), endDate:new Date("2026-08-12")},
+        {id:2, title:"Portfolio", description:"realisation d'un portfolio personnel pour la presentation de ma personne et de mes competences", status:"Termine", progress:100, tools:["React", "tailwind"], startYear:2026, startDate:new Date("2026-08-8"), endDate:new Date("2026-08-12")},
         {id:3, title:"E-commerce", description:"developpement d'un site e-commerce pour la vente de produits", status:"En cours", progress:60, tools:["React", "Tailwind", "Node", "Express", "MongoDB"], startYear:2026, startDate:new Date("2026-09-1"), endDate:new Date("2026-12-31")},
         {id:4, title:"Plateforme pour modeliste", description:"developpement d'une plateforme pour la mise en contact et la reservation d'une modeliste", status:"Planifié", progress:10, tools:["React", "Tailwind", "Node", "Express", "MongoDB"], startYear:2026, startDate:new Date("2026-09-1"), endDate:new Date("2026-12-31")},
     ]

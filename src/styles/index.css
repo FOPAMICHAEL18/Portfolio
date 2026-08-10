@@ -15,7 +15,7 @@
 }
 
 @layer base {
-  html, body {
+  body {
     @apply max-w-full overflow-x-hidden;
   }
 }
