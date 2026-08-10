@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@layer components {
+    .nav-link {
+        @apply  px-4 py-2 text-white hover:text-emerald-400 transition-all duration-200 ease-in-out rounded-lg ;
+    }
+
+    .nav-link-active {
+        @apply bg-linear-to-r from-emerald-400 to-emerald-500 hover:text-white;
+    }
+
+    .page {
+        @apply flex flex-col flex-1 px-56 ;
+    }
+}
