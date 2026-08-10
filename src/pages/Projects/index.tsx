@@ -31,10 +31,10 @@ const Projects = () => {
     };
 
     return (
-        <div className="page">
-            <h1 className="text-5xl font-extrabold text-transparent bg-clip-text bg-linear-to-r from-emerald-400 to-teal-500 px-4  pt-12 uppercase">My projects </h1>
+        <div className="page p-2">
+            <h1 className="text-5xl font-extrabold text-transparent bg-clip-text bg-linear-to-r from-emerald-400 to-teal-500 px-4  pt-12 uppercase min-w-md">My projects </h1>
             <p className="text-xl text-white p-4">Discover all my projects</p>
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 px-4 py-8">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 px-4 py-8">
                     {projectsList.map((project) => (
                         <div className=" rounded-lg p-6 border border-white/10 transition-all duration-200 ease-in-out hover:-translate-y-1 hover:shadow-lg hover:shadow-black/40 hover:cursor-pointer bg-slate-900" key={project.id}>
                             <div className="flex justify-between items-start mb-4 gap-4">

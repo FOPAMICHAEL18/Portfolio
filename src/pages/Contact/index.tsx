@@ -69,14 +69,14 @@ const Contact = () => {
     };
 
     return (
-        <div className="page items-center">
+        <div className="page items-center p-2">
             <div className="pt-12 pb-12">
-                <h1 className="text-5xl font-extrabold text-transparent bg-clip-text bg-linear-to-r from-emerald-400 to-teal-500 tracking-tight mb-3 text-center ">Travaillons ensemble</h1>
-                <p className   ="text-white  text-sm sm:text-xl leading-relaxed text-center max-w-2xl">
-                    Vous avez un projet en tête ou une opportunité de collaboration ? N'hésitez pas à me contacter !
+                <h1 className="text-5xl font-extrabold text-transparent bg-clip-text bg-linear-to-r from-emerald-400 to-teal-500 tracking-tight mb-3 p-2 text-center min-w-xl">Let's Build Something Together</h1>
+                <p className   ="text-white  text-sm sm:text-xl leading-relaxed text-center max-w-2xl px-10">
+                    Have a project in mind or an opportunity to collaborate? Don't hesitate to contact me!
                 </p>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start min-w-3xl pb-12">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start min-w-md sm:min-w-xl lg:min-w-3xl pb-12">
                     <Link to="mailto:fopamichael18@gmail.com" className="flex items-center gap-4 p-4 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-emerald-500 transition duration-200 group">
                         <div className="p-3 bg-emerald-500/20 text-emerald-500 group-hover:scale-105 rounded-lg transition-transform duration-200">
                             <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
@@ -97,7 +97,7 @@ const Contact = () => {
                         </svg>
                         </div>
                         <div>
-                        <span className="block text-xs text-neutral-400 font-medium">Coordonnées</span>
+                        <span className="block text-xs text-neutral-400 font-medium">Contact details</span>
                         <span className="text-sm font-semibold text-white">672758520</span>
                         </div>
                     </Link>
@@ -112,7 +112,7 @@ const Contact = () => {
                         </div>
                         <div>
                         <span className="block text-xs text-neutral-400 font-medium">GitHub</span>
-                        <span className="text-sm font-semibold text-white">Voir mon GitHub</span>
+                        <span className="text-sm font-semibold text-white">Visit my GitHub profile</span>
                         </div>
                     </Link>
                     <Link
@@ -126,15 +126,15 @@ const Contact = () => {
                         </div>
                         <div>
                         <span className="block text-xs text-neutral-400 font-medium">LinkedIn</span>
-                        <span className="text-sm font-semibold text-white">Voir mon linkedIn</span>
+                        <span className="text-sm font-semibold text-white">Connect on LinkedIn</span>
                         </div>
                     </Link>
             </div>
-            <form action="" className="flex flex-col gap-6 border border-white/10 p-10 rounded-2xl min-w-3xl" onSubmit={handleSubmit}>
-                <h1 className="text-center text-4xl font-extrabold text-transparent bg-clip-text bg-linear-to-r from-emerald-400 to-teal-500 mb-4">Poser moi votre probleme</h1>
+            <form action="" className="flex flex-col gap-6 border border-white/10 p-10 rounded-2xl min-w-md lg:min-w-3xl" onSubmit={handleSubmit}>
+                <h1 className="text-center text-3xl font-extrabold text-transparent bg-clip-text bg-linear-to-r from-emerald-400 to-teal-500 mb-4">State your problem/How can I help you?</h1>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                        <label htmlFor="name" className="block text-sm font-medium text-white">Nom</label>
+                        <label htmlFor="name" className="block text-sm font-medium text-white">Name</label>
                         <input type="text" id="name" name="name" required placeholder="John Doe" value={FormData.name} onChange={handleChange} className="px-2 mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500 focus:ring-opacity-50 sm:text-sm bg-slate-900 text-white min-h-12 focus:outline-none" />
                     </div>
                     <div>
@@ -144,11 +144,11 @@ const Contact = () => {
                 </div>
                 <div className="mb-4">
                     <label htmlFor="message" className="block text-sm font-medium text-white">Message</label>
-                    <textarea id="message" name="message" required rows={4} placeholder="Parlez-moi de votre projet..." value={FormData.message} onChange={handleChange} className="mt-1 px-2 block w-full rounded-md border-gray-300 shadow-sm focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500 focus:ring-opacity-50 sm:text-sm bg-slate-900 text-white focus:outline-none"></textarea>
+                    <textarea id="message" name="message" required rows={4} placeholder="Tell me about your project..." value={FormData.message} onChange={handleChange} className="mt-1 px-2 block w-full rounded-md border-gray-300 shadow-sm focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500 focus:ring-opacity-50 sm:text-sm bg-slate-900 text-white focus:outline-none"></textarea>
                 </div>
                 <div className="flex justify-center">
                     <button type="submit" disabled={status === 'submitting'} className="bg-emerald-500 text-white px-4 py-2 rounded hover:bg-emerald-600 transition duration-200 min-w-48 hover:cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed">
-                        {status === 'submitting' ? 'Envoi en cours...' : 'Envoyer'}
+                        {status === 'submitting' ? 'Sending...' : 'Send Message'}
                     </button>
                 </div>
                 {status === 'success' && <p className="text-emerald-500 text-center ">Merci pour votre message ! Je vous répondrai bientôt.</p>}

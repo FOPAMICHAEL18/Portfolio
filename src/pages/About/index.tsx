@@ -13,8 +13,8 @@ const About = () => {
     ]
 
     return (
-        <div className="page gap-12 items-center  justify-center ">
-            <div className="flex flex-col items-center">
+        <div className="page gap-12 items-center  justify-center p-8 ">
+            <div className="flex flex-col items-center min-w-md">
                 <h1 className="text-5xl font-extrabold text-transparent bg-clip-text bg-linear-to-r from-emerald-400 to-teal-500 mb-4 p-4 text-center uppercase">ABOUT ME</h1>
                 <p className="text-lg text-slate-400 leading-relaxed max-w-6xl text-center">
                     As a passionate software engineer focused on building reliable systems, I develop high-performance web applications designed to deliver 
@@ -22,15 +22,15 @@ const About = () => {
                     with modern, responsive interfaces (React, Tailwind CSS).
                 </p>
 
-                <p className="text-lg text-slate-400 leading-relaxed">
+                <p className="text-lg text-slate-400 leading-relaxed text-center">
                     Driven by curiosity and technical rigor, I enjoy solving complex problems and turning concrete ideas into robust, scalable software.
                 </p>
             </div>
-            <div className="flex flex-col gap-3">
+            <div className="flex flex-col gap-3  min-w-md mb-12">
                 <h2 className="text-5xl font-extrabold text-transparent bg-clip-text bg-linear-to-r from-emerald-400 to-teal-500 mb-4 p-4 text-center uppercase">MY SKILLS</h2>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-6">
                     {skillsList.map((skill) => (
-                        <div key={skill.id} className="p-6 rounded-xl shadow-md border-white/10  border-2 transition-all hover:shadow-lg  hover:cursor-pointer" >
+                        <div key={skill.id} className="p-6 rounded-xl shadow-md border-white/10  border-2 transition-all hover:shadow-lg  hover:cursor-pointer min-w-44" >
                             <h3 className="text-3xl font-extrabold text-transparent bg-clip-text bg-linear-to-r from-emerald-400 to-teal-500  mb-2">{skill.title}</h3>
                             <p className="text-gray-600 text-xl">{skill.els}</p>
                         </div>
