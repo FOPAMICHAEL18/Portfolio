@@ -71,7 +71,7 @@ const Contact = () => {
     return (
         <div className="page items-center p-2">
             <div className="pt-12 pb-12">
-                <h1 className="text-5xl font-extrabold text-transparent bg-clip-text bg-linear-to-r from-emerald-400 to-teal-500 tracking-tight mb-3 p-2 text-center min-w-xl">Let's Build Something Together</h1>
+                <h1 className="text-5xl font-extrabold text-transparent bg-clip-text bg-linear-to-r from-emerald-400 to-teal-500 tracking-tight mb-3 p-2 text-center min-w-md">Let's Build Something Together</h1>
                 <p className   ="text-white  text-sm sm:text-xl leading-relaxed text-center max-w-2xl px-10">
                     Have a project in mind or an opportunity to collaborate? Don't hesitate to contact me!
                 </p>
